@@ -17,4 +17,3 @@ exclude:
   - Makefile
   - README.md
   - tools/
-  - "*.bib"

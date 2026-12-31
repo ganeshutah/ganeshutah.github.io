@@ -1,0 +1,5 @@
+# Redirect only the landing page of ~ganesh to the GitHub Pages site.
+# RedirectMatch, not Redirect: a plain "Redirect 301 /~ganesh/ ..." is
+# prefix-matching and would also drag science06.html, bio-2024.txt and the
+# images along with it, breaking old citations to those files.
+RedirectMatch 301 ^/~ganesh/(index\.html)?$ https://ganeshutah.github.io/
