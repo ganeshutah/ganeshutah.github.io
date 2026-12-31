@@ -1,0 +1,20 @@
+title: Ganesh Gopalakrishnan
+description: >-
+  Professor, Kahlert School of Computing, University of Utah.
+  Formal methods, high-performance computing, and automata.
+theme: minima
+url: "https://ganeshutah.github.io"
+
+header_pages:
+  - research.md
+  - publications.md
+  - teaching.md
+  - students.md
+  - bio.md
+
+# Keep build output and editor leftovers out of the published site.
+exclude:
+  - Makefile
+  - README.md
+  - tools/
+  - "*.bib"
