@@ -1,0 +1,79 @@
+---
+# Only the main Sass file needs front matter (the dashes are enough).
+# This file overrides the copy minima ships; minima's _includes/head.html
+# links /assets/main.css, so the overrides must live here rather than in
+# assets/css/style.scss, which nothing on this theme loads.
+---
+
+// Overrides for the minima theme. Minima declares its variables with
+// !default, so anything set before the @import below wins; rules written
+// after it override the theme's own.
+
+// Body text, down from minima's 16px. $small-font-size and the relative
+// heading sizes are both derived from this, so they follow along.
+$base-font-size: 15px;
+$base-line-height: 1.55;
+
+@import "minima";
+
+// Minima sizes the page title at 42px and the year headings (h2) at twice the
+// body size. Both are heavy-handed for short headings like "2024", so they
+// are set explicitly here rather than left to scale.
+
+.post-title,
+.post-content h1,
+.page-heading {
+  font-size: 28px;
+  letter-spacing: -0.5px;
+  line-height: 1.2;
+}
+
+.post-content h2 {
+  font-size: 19px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  margin-top: 34px;
+  // A hairline keeps the year sections scannable now that they no longer
+  // stand out by size alone. Delete these two lines for plain headings.
+  padding-bottom: 4px;
+  border-bottom: 1px solid $grey-color-light;
+}
+
+.post-content h3 {
+  font-size: 17px;
+  font-weight: 600;
+  margin-top: 26px;
+}
+
+.post-content h4 {
+  font-size: 15px;
+  font-weight: 600;
+  margin-top: 22px;
+}
+
+// The same reductions at narrow widths, where minima otherwise steps the
+// headings down to its own separate set of sizes.
+@include media-query($on-laptop) {
+  .post-title,
+  .post-content h1,
+  .page-heading {
+    font-size: 25px;
+  }
+
+  .post-content h2 {
+    font-size: 18px;
+  }
+
+  .post-content h3 {
+    font-size: 16px;
+  }
+
+  .post-content h4 {
+    font-size: 15px;
+  }
+}
+
+// Site name in the header, down from 26px.
+.site-title {
+  font-size: 21px;
+}
