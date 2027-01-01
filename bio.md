@@ -3,9 +3,6 @@ layout: page
 title: Bio
 ---
 
-A biography for conference programs and introductions — written to be
-copied as it stands. *Current as of June 2024.*
-
 <!-- NUMBERS TO REFRESH. These were accurate in June 2024 and will have moved:
        - "26 graduated PhD students", "currently advising six more"
        - "over 200 refereed papers"
@@ -14,7 +11,8 @@ copied as it stands. *Current as of June 2024.*
          awards (2446084, 2403379, 2346394, 2217154, 2124100), so either some
          are missing from that page or this count has changed. The REU site
          award 2244492 was removed from that page on purpose.
-     Update the date on the line above whenever you revise these. -->
+     The "Current as of June 2024" line that used to head this page was
+     removed, so nothing here shows the reader how old these numbers are. -->
 
 Ganesh L. Gopalakrishnan (Senior Member of IEEE and ACM Distinguished
 Scientist) earned his B.Sc. (EE) from NIT Calicut in 1978, his M.Tech. (EE)
