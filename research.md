@@ -13,6 +13,10 @@ hardware.
 
 ## Workshops organized
 
+- **ARRAY 2026**, 12th ACM SIGPLAN International Workshop on Libraries,
+  Languages and Compilers for Array Programming, co-located with PLDI 2026,
+  Boulder, Colorado, June 2026 —
+  [workshop page](https://pldi26.sigplan.org/home/ARRAY-2026).
 - **VSS 2025**, International Workshop on Verification of Scientific
   Software, Hamilton, Ontario, 4 May 2025 —
   [program](https://vsl.cis.udel.edu/vss2025/).

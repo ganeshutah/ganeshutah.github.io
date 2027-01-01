@@ -3,16 +3,22 @@ layout: page
 title: Bio
 ---
 
-<!-- NUMBERS TO REFRESH. These were accurate in June 2024 and will have moved:
-       - "26 graduated PhD students", "currently advising six more"
-       - "over 200 refereed papers"
-       - "mentored 60 Undergraduate Researchers"
-       - "seven active NSF grants" -- note that research.html lists FIVE NSF
-         awards (2446084, 2403379, 2346394, 2217154, 2124100), so either some
-         are missing from that page or this count has changed. The REU site
-         award 2244492 was removed from that page on purpose.
-     The "Current as of June 2024" line that used to head this page was
-     removed, so nothing here shows the reader how old these numbers are. -->
+<!-- NUMBERS TO REFRESH. Counted 31 December 2026 from the CV repo
+     (Ganesh-CV-Resume-CandP/CV), not from this site:
+       - "31 graduated PhD students", "three more" -- TEACHING.tex, the
+         graduated and current Ph.D. committee lists. Same source as the
+         PhD Advisees section of students.html; update both together.
+       - "over 290 refereed papers" -- 251 entries in CONF-PUBS.tex and 42 in
+         JOURNAL-PUBS.tex, 293 together. Books and book chapters not counted.
+       - "62 undergraduate researchers" -- the REU list in TEACHING.tex.
+       - "four active NSF grants" is the one number NOT counted: it is
+         derived from the award end dates in RESEARCH.tex, which leave
+         2446084 (to 03/2029), 2403379 (to 06/2027), 2346394 (to 06/2027)
+         and 2217154 (five years from June 2022) running, while 2124100 and
+         REU 2244492 have ended and 2512372 was 2025 travel money. Confirm
+         against current award records before relying on it.
+     Nothing on the page now tells a reader how old these numbers are, since
+     the "Current as of" line was removed. -->
 
 Ganesh L. Gopalakrishnan (Senior Member of IEEE and ACM Distinguished
 Scientist) earned his B.Sc. (EE) from NIT Calicut in 1978, his M.Tech. (EE)
@@ -27,10 +33,11 @@ Engineering: Applied Automata Theory and Logic*, Springer, 2006, also offers a
 unique perspective into his approach to teaching automata and logic in a
 hands-on way.
 
-Prof. Gopalakrishnan has been the primary advisor for 26 graduated PhD
-students and is currently advising six more. For this, he obtains funding from
-the Department of Energy and seven active NSF grants. He has published over
-200 refereed papers, and has mentored 60 undergraduate researchers to date.
+Prof. Gopalakrishnan has been the primary advisor for 31 graduated PhD
+students and is currently advising three more. For this, he obtains funding
+from the Department of Energy and four active NSF grants. He has published
+over 290 refereed papers, and has mentored 62 undergraduate researchers to
+date.
 
 His main research interests are in correctness and reproducibility methods for
 software involving floating-point operations. In this area, he is working on
