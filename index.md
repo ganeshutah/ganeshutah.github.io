@@ -9,10 +9,9 @@ title: Ganesh Gopalakrishnan
 <img src="assets/webpage-photo.jpg" alt="Ganesh Gopalakrishnan" width="260"
      style="float:right; margin:0 0 1em 1.5em;">
 
-50 S Central Campus Dr, Room 3428 MEB
+75 South, Price College of Engineering Building, Room 5065
 <br>Salt Lake City, UT 84112-9205
 <br>Email: firstname at c s DOT utah DOT edu
-<br>Phone: 801-581-8224 (KSoC office)
 
 Full name: Ganesh Lalitha Gopalakrishnan — published as Ganesh
 Gopalakrishnan. A longer [biography](bio.html) is available, and my
@@ -29,8 +28,7 @@ reasoning about what happens to numerical behavior when code is ported
 between machines or when its data is compressed. Current projects span
 correctness-preserving software porting, formal methods bridging data and
 numerics, compression-aware scientific machine learning, and a workbench for
-reliable and efficient numerics. I also direct an NSF REU site on trust and
-reproducibility in intelligent computation.
+reliable and efficient numerics.
 
 ## Recent highlights
 
@@ -48,7 +46,7 @@ reproducibility in intelligent computation.
 - **VSS 2025**, the International Workshop on Verification of Scientific
   Software, Hamilton, Ontario, May 2025 —
   [program](https://vsl.cis.udel.edu/vss2025/).
-- **Supercomputing 2024** — half-day tutorial.
+- **Supercomputing Tutorials** — [fpanalysistools.org](https://fpanalysistools.org).
 
 <!-- Keep this list to five entries. When you add one, delete the oldest and
      move it to research.html or publications.html if it is worth keeping. -->
@@ -58,11 +56,9 @@ reproducibility in intelligent computation.
 <p>
 <a href="assets/siberia_ganesh.jpg"><img src="assets/siberia_ganesh.jpg"
    alt="Siberian head-warmer" height="120"></a>
-<a href="assets/My-Super-Transportation.jpg"><img src="assets/My-Super-Transportation.jpg"
-   alt="My other ride" height="120"></a>
 <a href="assets/TwentePhDExaminer.jpg"><img src="assets/TwentePhDExaminer.jpg"
    alt="PhD opponent at Twente" height="120"></a>
 <br>
-<small>Siberian head-warmer &middot; my other ride &middot;
+<small>Siberian head-warmer &middot;
 PhD &lsquo;opponent&rsquo; at Twente</small>
 </p>
