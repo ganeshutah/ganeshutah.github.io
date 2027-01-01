@@ -14,10 +14,7 @@ title: Ganesh Gopalakrishnan
 <br>Email: firstname at c s DOT utah DOT edu
 
 Full name: Ganesh Lalitha Gopalakrishnan — published as Ganesh
-Gopalakrishnan. A longer [biography](bio.html) is available, and my
-[research](research.html), [publications](publications.html),
-[teaching](teaching.html) and [students](students.html) each have their own
-page.
+Gopalakrishnan.
 
 ## Current work
 
@@ -30,12 +27,23 @@ correctness-preserving software porting, formal methods bridging data and
 numerics, compression-aware scientific machine learning, and a workbench for
 reliable and efficient numerics.
 
+## Textbook
+
+**Automata and Computability: A Programmer's Perspective.** The **Activity
+Edition** of the book is [free to download](/go/book), and there is an
+[overview video](https://youtu.be/jeeo2qBbu5k). It is released with the
+approval of Taylor & Francis — please cite them when you use it.
+
+The book is built around **Jove**, a Python library for building and animating
+DFA, NFA, PDA, Turing machines, regular expressions and lambda terms, all
+runnable in Google Colab with nothing to install.
+
+- [Jove on GitHub](https://github.com/ganeshutah/Jove)
+- [Concept notebooks](https://github.com/ganeshutah/Jove/tree/master/Concept-Notebooks) —
+  one short, self-contained notebook per concept
+
 ## Recent highlights
 
-- **Automata and Computability using Google Colab**, the Activity Edition of
-  the book, is [free to download](/go/book),
-  with an [overview video](https://youtu.be/jeeo2qBbu5k). Released with the
-  approval of Taylor & Francis — please cite them when you use it.
 - **PLDI 2025 Array Workshop** — [paper and slides](https://github.com/ganeshutah/PLDI25-Array-Workshop/),
   and the [talk video](https://www.youtube.com/live/AM3CjT-JZ54?si=jf0oL9bScKnk8Yrp&t=10543).
 - **SPARC Lecture Series**, NIT Calicut, May 2025 —

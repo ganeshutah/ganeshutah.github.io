@@ -3,21 +3,6 @@ layout: page
 title: Teaching
 ---
 
-## Automata and Computability: A Programmer's Perspective
-
-The **Activity Edition** of the book is
-[free to download](/go/book),
-and there is an [overview video](https://youtu.be/jeeo2qBbu5k). It is released
-with the approval of Taylor & Francis — please cite them when you use it.
-
-The book is built around **Jove**, a Python library for building and animating
-DFA, NFA, PDA, Turing machines, regular expressions and lambda terms, all
-runnable in Google Colab with nothing to install.
-
-- [Jove on GitHub](https://github.com/ganeshutah/Jove)
-- [Concept notebooks](https://github.com/ganeshutah/Jove/tree/master/Concept-Notebooks) —
-  one short, self-contained notebook per concept
-
 ## Lecture notes
 
 [Slides](https://drive.google.com/drive/folders/1LJdDPwOuw696Hx4WMZBBm8hSYgeGV-Cc?usp=drive_link)
