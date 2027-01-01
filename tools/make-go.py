@@ -71,7 +71,27 @@ COURSE = {
   "18-church-turing":       ("The Church-Turing thesis", "For_CS3100_Fall2024/21_NPC_Lambda/CH18_Church_Turing.ipynb"),
 }
 
+# SOS companion notebooks.  These live INSIDE a concept folder as
+# <Concept>-SOS.ipynb, so the notebook name is not the folder name and the
+# COLAB template above does not fit them -- hence their own table.
+# Key -> (label, path under Concept-Notebooks/).
+# Keys are kept to <= 24 characters: that is what fits on the second line of
+# a margin link (see jove-golinks.tex).  Once printed in the book, never change.
+SOS = {
+  "4-dfa-sos":  ("A DFA as SOS derivation rules",
+                 "Chapter4-DFA/Concept-Designing-A-DFA/"
+                 "Concept-Designing-A-DFA-SOS.ipynb"),
+  "7-nfa-sos":  ("An NFA as two SOS systems: small-step and big-step Eclosure",
+                 "Chapter7-NFA/Concept-Subset-Construction/"
+                 "Concept-Subset-Construction-SOS.ipynb"),
+  "12-pda-sos": ("A PDA as SOS derivation rules",
+                 "Chapter12-PDA/Concept-PDA-Basics/"
+                 "Concept-PDA-Basics-SOS.ipynb"),
+}
+
 GITHUB = "https://github.com/ganeshutah/Jove/blob/master/%s"
+SOS_COLAB = ("https://colab.research.google.com/github/ganeshutah/Jove/blob/"
+             "master/Concept-Notebooks/%s")
 COLAB_REPO = ("https://colab.research.google.com/github/ganeshutah/Jove/blob/"
               "master/%s")
 
@@ -111,6 +131,10 @@ assert len(seen) == len(set(nbs)), "a notebook was dropped"
 clash = (set(seen) | set(MANUAL)) & set(COURSE)
 assert not clash, "key collision: %s" % sorted(clash)
 assert not (set(seen) & set(MANUAL)), "key collision with MANUAL"
+clash = set(SOS) & (set(seen) | set(MANUAL) | set(COURSE))
+assert not clash, "key collision with SOS: %s" % sorted(clash)
+over = [k for k in SOS if len(k) > 24]
+assert not over, "SOS key too long for a margin line: %s" % over
 
 os.makedirs(OUT, exist_ok=True)
 rows = []
@@ -141,12 +165,29 @@ with open(os.path.join(OUT, "KEYS.md"), "w") as fh:
     for k, nb, url in rows:
         fh.write("| [`go/%s`](/go/%s) | [%s](%s) |\n"
                  % (k, k, nb.split("/")[1], url))
+    fh.write("\n## SOS transition-system notebooks\n\n")
+    fh.write("| Short link | Notebook |\n|---|---|\n")
+    for k in sorted(SOS, key=lambda x: (int(x.split("-")[0]), x)):
+        what, path = SOS[k]
+        fh.write("| [`go/%s`](/go/%s) | [%s](%s) |\n"
+                 % (k, k, what, SOS_COLAB % path))
     fh.write("\n## Course notebooks linked from the book's activity boxes\n\n")
     fh.write("| Short link | Notebook |\n|---|---|\n")
     for k in sorted(COURSE, key=lambda x: (int(x.split("-")[0]), x)):
         what, path = COURSE[k]
         fh.write("| [`go/%s`](/go/%s) | [%s](%s) |\n"
                  % (k, k, what, course_url(path)))
+
+for k, (what, path) in SOS.items():
+    url = SOS_COLAB % path
+    with open(os.path.join(OUT, k + ".html"), "w") as fh:
+        fh.write(
+            '<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
+            '<title>Jove SOS notebook: %s</title>\n<link rel="canonical" href="%s">\n'
+            '<meta http-equiv="refresh" content="0; url=%s">\n</head>\n<body>\n'
+            '<p>Taking you to <b>%s</b>.</p>\n'
+            '<p>If nothing happens, <a href="%s">open it here</a>.</p>\n'
+            '</body>\n</html>\n' % (k, url, url, what, url))
 
 for k, (what, path) in COURSE.items():
     url = course_url(path)
@@ -169,5 +210,5 @@ for k, (what, url) in MANUAL.items():
             '<p>If nothing happens, <a href="%s">open it here</a>.</p>\n'
             '</body>\n</html>\n' % (what, url, url, what, url))
 
-print("wrote %d concept, %d course and %d other redirects into %s"
-      % (len(rows), len(COURSE), len(MANUAL), os.path.normpath(OUT)))
+print("wrote %d concept, %d SOS, %d course and %d other redirects into %s"
+      % (len(rows), len(SOS), len(COURSE), len(MANUAL), os.path.normpath(OUT)))

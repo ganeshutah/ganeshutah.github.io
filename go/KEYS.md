@@ -213,6 +213,14 @@ book it is permanent, so these names do not change.
 | [`go/9-state-elimination`](/go/9-state-elimination) | [Concept-State-Elimination](https://colab.research.google.com/github/ganeshutah/Jove/blob/master/Concept-Notebooks/Chapter9-NFA2RE/Concept-State-Elimination/Concept-State-Elimination.ipynb) |
 | [`go/9-three-models`](/go/9-three-models) | [Concept-Three-Models-Equally-Powerful](https://colab.research.google.com/github/ganeshutah/Jove/blob/master/Concept-Notebooks/Chapter9-NFA2RE/Concept-Three-Models-Equally-Powerful/Concept-Three-Models-Equally-Powerful.ipynb) |
 
+## SOS transition-system notebooks
+
+| Short link | Notebook |
+|---|---|
+| [`go/4-dfa-sos`](/go/4-dfa-sos) | [A DFA as SOS derivation rules](https://colab.research.google.com/github/ganeshutah/Jove/blob/master/Concept-Notebooks/Chapter4-DFA/Concept-Designing-A-DFA/Concept-Designing-A-DFA-SOS.ipynb) |
+| [`go/7-nfa-sos`](/go/7-nfa-sos) | [An NFA as two SOS systems: small-step and big-step Eclosure](https://colab.research.google.com/github/ganeshutah/Jove/blob/master/Concept-Notebooks/Chapter7-NFA/Concept-Subset-Construction/Concept-Subset-Construction-SOS.ipynb) |
+| [`go/12-pda-sos`](/go/12-pda-sos) | [A PDA as SOS derivation rules](https://colab.research.google.com/github/ganeshutah/Jove/blob/master/Concept-Notebooks/Chapter12-PDA/Concept-PDA-Basics/Concept-PDA-Basics-SOS.ipynb) |
+
 ## Course notebooks linked from the book's activity boxes
 
 | Short link | Notebook |
