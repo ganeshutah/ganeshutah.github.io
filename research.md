@@ -58,9 +58,6 @@ therefore attributed collectively to all of them.
 - **NSF 2346394** — Collaborative Research: CIRC: Medium: New: Workbench for
   Reliable and Efficient Numerics.
   *Began Fall 2024, for three years.*
-- **NSF 2244492** — REU Site: Trust and Reproducibility Education for
-  Undergraduates. Intelligent Computation for Science and Engineering.
-  *Awarded 27 February 2023, for three years.*
 - **NSF 2217154** — Senior Personnel, PPoSS. Collaborative Research: PPoSS:
   Large: A Comprehensive Framework for Efficient, Scalable, and
   Performance-Portable Tensor Applications.

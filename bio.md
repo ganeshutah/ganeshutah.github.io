@@ -10,9 +10,10 @@ copied as it stands. *Current as of June 2024.*
        - "26 graduated PhD students", "currently advising six more"
        - "over 200 refereed papers"
        - "mentored 60 Undergraduate Researchers"
-       - "seven active NSF grants" -- note that research.html lists SIX NSF
-         awards (2446084, 2403379, 2346394, 2244492, 2217154, 2124100), so
-         either one is missing from that page or this count has changed.
+       - "seven active NSF grants" -- note that research.html lists FIVE NSF
+         awards (2446084, 2403379, 2346394, 2217154, 2124100), so either some
+         are missing from that page or this count has changed. The REU site
+         award 2244492 was removed from that page on purpose.
      Update the date on the line above whenever you revise these. -->
 
 Ganesh L. Gopalakrishnan (Senior Member of IEEE and ACM Distinguished
