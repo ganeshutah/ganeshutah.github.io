@@ -5,75 +5,136 @@
 # assets/css/style.scss, which nothing on this theme loads.
 ---
 
-// Overrides for the minima theme. Minima declares its variables with
-// !default, so anything set before the @import below wins; rules written
-// after it override the theme's own.
+// ---------------------------------------------------------------------------
+// The two sizes everything on the site uses. Sizes are in points, as asked;
+// browsers treat 1pt as 1/72in against a 96px inch, so 12pt renders at 16px
+// and 14pt at about 18.7px.
+// ---------------------------------------------------------------------------
 
-// Body text, down from minima's 16px. $small-font-size and the relative
-// heading sizes are both derived from this, so they follow along.
-$base-font-size: 15px;
-$base-line-height: 1.55;
+$body-size:    12pt;   // publications, paragraphs, lists, nav, everything
+$heading-size: 14pt;   // page titles
+
+// Year headings sit at $body-size and are told apart by weight and a rule
+// instead of by size. Change this to $heading-size to make the years match
+// the page title.
+$section-size: $body-size;
+
+// Minima declares its variables with !default, so these win, and it derives
+// $small-font-size and every relative heading size from $base-font-size.
+$base-font-size:   $body-size;
+$base-line-height: 1.45;
 
 @import "minima";
 
-// Minima sizes the page title at 42px and the year headings (h2) at twice the
-// body size. Both are heavy-handed for short headings like "2024", so they
-// are set explicitly here rather than left to scale.
+// ---------------------------------------------------------------------------
+// Crisper text. The stack is already the system UI font, which hints best on
+// screen; these two let macOS draw it thinner rather than smeared bold.
+// ---------------------------------------------------------------------------
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+// ---------------------------------------------------------------------------
+// Headings. Minima scales these off the body size (h2 at 2x, h3 at 1.625x and
+// so on) and steps them down again under 800px, so each one is set flat here,
+// both outside and inside that media query.
+// ---------------------------------------------------------------------------
 
 .post-title,
 .post-content h1,
 .page-heading {
-  font-size: 28px;
-  letter-spacing: -0.5px;
-  line-height: 1.2;
+  font-size: $heading-size;
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 1.3;
 }
 
 .post-content h2 {
-  font-size: 19px;
+  font-size: $section-size;
   font-weight: 600;
-  letter-spacing: 0.01em;
-  margin-top: 34px;
-  // A hairline keeps the year sections scannable now that they no longer
-  // stand out by size alone. Delete these two lines for plain headings.
-  padding-bottom: 4px;
+  margin-top: 28px;
+  margin-bottom: 8px;
+  padding-bottom: 3px;
   border-bottom: 1px solid $grey-color-light;
 }
 
-.post-content h3 {
-  font-size: 17px;
+.post-content h3,
+.post-content h4,
+.post-content h5,
+.post-content h6 {
+  font-size: $body-size;
   font-weight: 600;
-  margin-top: 26px;
+  margin-top: 20px;
+  margin-bottom: 4px;
 }
 
-.post-content h4 {
-  font-size: 15px;
-  font-weight: 600;
-  margin-top: 22px;
-}
-
-// The same reductions at narrow widths, where minima otherwise steps the
-// headings down to its own separate set of sizes.
 @include media-query($on-laptop) {
   .post-title,
   .post-content h1,
   .page-heading {
-    font-size: 25px;
+    font-size: $heading-size;
   }
 
   .post-content h2 {
-    font-size: 18px;
+    font-size: $section-size;
   }
 
-  .post-content h3 {
-    font-size: 16px;
-  }
-
+  .post-content h3,
   .post-content h4 {
-    font-size: 15px;
+    font-size: $body-size;
   }
 }
 
-// Site name in the header, down from 26px.
+// ---------------------------------------------------------------------------
+// Everything minima sizes on its own, brought to the one body size so the
+// page really is uniform. Blockquotes and captions were deliberately larger
+// or smaller than the body text; code keeps a hair less, as monospace runs
+// visually bigger at the same nominal size.
+// ---------------------------------------------------------------------------
+
+blockquote,
+figcaption,
+.post-meta,
+.post-list-heading,
+.post-link,
+.footer-col-wrapper,
+.footer-heading,
+.site-nav .page-link {
+  font-size: $body-size;
+}
+
+blockquote {
+  font-style: normal;
+  letter-spacing: 0;
+}
+
+pre,
+code {
+  font-size: 11pt;
+}
+
+// The site name in the header: one step up, matching the page titles.
 .site-title {
-  font-size: 21px;
+  font-size: $heading-size;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+// Tighten the publication lists, which are the bulk of the site.
+.post-content {
+  ul,
+  ol {
+    margin-bottom: 12px;
+  }
+
+  li {
+    margin-bottom: 4px;
+  }
+
+  p {
+    margin-bottom: 12px;
+  }
 }

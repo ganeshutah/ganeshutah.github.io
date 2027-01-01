@@ -1,0 +1,11 @@
+{%- comment -%}
+Overrides minima's _includes/footer.html, which printed site.title as a
+heading, then site.title again as a contact name, then site.description.
+Emptying this include drops the whole <footer> element from every page of
+the site, which is what was wanted, rather than hiding it with CSS.
+
+Nothing else was in that footer: _config.yml sets no author, email or social
+accounts, so the only content it ever rendered was those three strings.
+
+To bring a footer back, put markup here; minima styles .site-footer.
+{%- endcomment -%}
