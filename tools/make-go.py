@@ -87,6 +87,13 @@ SOS = {
   "12-pda-sos": ("A PDA as SOS derivation rules",
                  "Chapter12-PDA/Concept-PDA-Basics/"
                  "Concept-PDA-Basics-SOS.ipynb"),
+  # Not a companion: a full concept notebook (Chapter 8, concept 14) whose
+  # subject happens to be SOS.  It is listed here rather than in the
+  # proposal table because the table leaves it unplaced, so the generator
+  # that reads the table would never mint a key for it.
+  "8-sos-morse": ("SOS in Morse, corrected one bit at a time",
+                  "Chapter8-RE/Concept-SOS-Morse-Code-One-Bit-Correcting/"
+                  "Concept-SOS-Morse-Code-One-Bit-Correcting.ipynb"),
 }
 
 GITHUB = "https://github.com/ganeshutah/Jove/blob/master/%s"

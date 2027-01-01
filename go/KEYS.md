@@ -219,6 +219,7 @@ book it is permanent, so these names do not change.
 |---|---|
 | [`go/4-dfa-sos`](/go/4-dfa-sos) | [A DFA as SOS derivation rules](https://colab.research.google.com/github/ganeshutah/Jove/blob/master/Concept-Notebooks/Chapter4-DFA/Concept-Designing-A-DFA/Concept-Designing-A-DFA-SOS.ipynb) |
 | [`go/7-nfa-sos`](/go/7-nfa-sos) | [An NFA as two SOS systems: small-step and big-step Eclosure](https://colab.research.google.com/github/ganeshutah/Jove/blob/master/Concept-Notebooks/Chapter7-NFA/Concept-Subset-Construction/Concept-Subset-Construction-SOS.ipynb) |
+| [`go/8-sos-morse`](/go/8-sos-morse) | [SOS in Morse, corrected one bit at a time](https://colab.research.google.com/github/ganeshutah/Jove/blob/master/Concept-Notebooks/Chapter8-RE/Concept-SOS-Morse-Code-One-Bit-Correcting/Concept-SOS-Morse-Code-One-Bit-Correcting.ipynb) |
 | [`go/12-pda-sos`](/go/12-pda-sos) | [A PDA as SOS derivation rules](https://colab.research.google.com/github/ganeshutah/Jove/blob/master/Concept-Notebooks/Chapter12-PDA/Concept-PDA-Basics/Concept-PDA-Basics-SOS.ipynb) |
 
 ## Course notebooks linked from the book's activity boxes
