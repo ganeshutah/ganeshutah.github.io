@@ -11,9 +11,6 @@ Principal Investigator, DOE XStack Project.
 ComPort investigates methods to port software reliably across upcoming
 hardware.
 
-**Trust and Reproducibility of Intelligent Computation** — Principal
-Investigator, NSF REU Site. [Project site](https://treu.cs.utah.edu).
-
 ## Workshops organized
 
 - **VSS 2025**, International Workshop on Verification of Scientific

@@ -3,9 +3,9 @@ layout: page
 title: Publications
 ---
 
-Papers and software releases from 2018 onward, most recent first. Most of
-this work draws on several of the projects listed under
-[research](research.html) at once.
+Papers from 2018 onward, most recent first. Most of this work draws on
+several of the projects listed under [research](research.html) at once; the
+tools themselves are on the [software](software.html) page.
 
 All of the entries below are also available as
 [`publications.bib`](/publications.bib) if you would rather not retype them.
@@ -202,14 +202,3 @@ All of the entries below are also available as
   Zvonimir Rakamarić, Ganesh Gopalakrishnan. *ACM Transactions on Programming
   Languages and Systems 41(1), December 2018, 2:1–2:39.*
   [paper](https://doi.org/10.1145/3230733)
-
-## Software
-
-- [**GPU-FPX**](https://github.com/LLNL/GPU-FPX) — floating-point exception
-  detection in NVIDIA GPUs.
-- [**PyBlaz**](https://github.com/damtharvey/pyblaz) — operating directly on
-  compressed arrays.
-- [**FTTN**](https://zenodo.org/records/10673370) — feature-targeted testing
-  of matrix accelerators.
-- **TrackedFloats** — floating-point exception tracking, released on Zenodo
-  in 2024 and used by FlowFPX.

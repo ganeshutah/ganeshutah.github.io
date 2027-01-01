@@ -8,6 +8,7 @@ url: "https://ganeshutah.github.io"
 header_pages:
   - research.md
   - publications.md
+  - software.md
   - teaching.md
   - students.md
   - bio.md
