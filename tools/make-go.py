@@ -36,6 +36,49 @@ MANUAL = {
             "https://sites.google.com/gcloud.utah.edu/codac/home"),
 }
 
+# The course notebooks that the book's existing yellow activity boxes already
+# point at (For_CS3100_Fall2024 and two one-off files). Key -> (label, path in
+# the ganeshutah/Jove repo). Notebooks open in Colab; .py files open on GitHub.
+# Once a key is printed in the book, never change it.
+COURSE = {
+  "0-overview":             ("Overview of CS3100", "For_CS3100_Fall2024/00_Overview_Of_CS3100/Overview_Of_CS3100.ipynb"),
+  "1-diophantine-lab":      ("Diophantine equations", "For_CS3100_Fall2024/01_Computability_Languages/1b_Diophantine.ipynb"),
+  "2-language-basics":      ("Language basics", "For_CS3100_Fall2024/01_Computability_Languages/1c_Language_Basics.ipynb"),
+  "2-language-details":     ("Language details", "For_CS3100_Fall2024/01_Computability_Languages/1d_Language_Details.ipynb"),
+  "3-langdef-py":           ("LangDef.py, the language library", "jove/LangDef.py"),
+  "3-lexicographic-order":  ("Lexicographic order", "For_CS3100_Fall2024/01_Computability_Languages/1f_lexlt.ipynb"),
+  "4-basic-dfa":            ("Basic DFA", "For_CS3100_Fall2024/02_Basic_DFA/Basic_DFA.ipynb"),
+  "5-dfa-illustrations":    ("DFA illustrations", "For_CS3100_Fall2024/03_Advanced_DFA/DFA-Illustrations.ipynb"),
+  "6-dfa-algorithms":       ("DFA algorithms", "For_CS3100_Fall2024/03_Advanced_DFA/DFA_Algorithms.ipynb"),
+  "7-basic-nfa":            ("Basic NFA", "For_CS3100_Fall2024/04_NFA/Basic_NFA.ipynb"),
+  "7-nfa-tutorial":         ("NFA tutorial", "For_CS3100_Fall2024/04_NFA/NFA_Tutorial.ipynb"),
+  "7-nfa-operations":       ("NFA operations", "For_CS3100_Fall2024/04_NFA/NFA_Operations.ipynb"),
+  "7-basic-nfa2dfa":        ("Basic NFA to DFA", "For_CS3100_Fall2024/05_NFA2DFA/Basic_NFA2DFA.ipynb"),
+  "7-every-3block-has-2":   ("Every 3-block has two", "For_CS3100_Fall2024/05_NFA2DFA/Every_3Block_Has2.ipynb"),
+  "8-reglang-tutorial":     ("Regular language tutorial", "For_CS3100_Fall2024/06_RE/RegLang_Tutorial.ipynb"),
+  "8-postage-stamp-test":   ("Postage stamp test", "For_CS3100_Fall2024/06_RE/Postage_Stamp_Test.ipynb"),
+  "9-re-exercises":         ("RE exercises", "For_CS3100_Fall2024/08_Min_DFA/RE_Exercises_For_Quiz5.ipynb"),
+  "10-derivatives-lab":     ("Derivatives, worked through", "For_CS3100_Fall2024/15_Derivatives/CH10_Derivatives_Chatty.ipynb"),
+  "11-calculator-ptree":    ("Calculator with parse-tree drawing", "For_CS3100_Fall2024/11_CFG/Calculator_with_Parse_Tree_Drawing.ipynb"),
+  "11-re2nfa-ptree":        ("RE to NFA with parse trees", "For_CS3100_Fall2024/11_CFG/RE2_NFA_PT.ipynb"),
+  "12-pda-lab":             ("Pushdown automata", "For_CS3100_Fall2024/10_PDA/CH12.ipynb"),
+  "12-pda-exercises":       ("PDA exercises", "For_CS3100_Fall2024/10_PDA/PDA_Exs_Lec19.ipynb"),
+  "12-pda-examples":        ("PDA examples", "For_CS3100_Fall2024/10_PDA/pdas_lec15.ipynb"),
+  "13-tm-examples":         ("Turing machine examples", "For_CS3100_Fall2024/17_DTMs_and_NDTMs/CH13-TM-Examples.ipynb"),
+  "13-tm-illustrations":    ("Turing machine illustrations", "For_CS3100_Fall2024/18_More_TM_Exs/TM_Illustrations_Lec21.ipynb"),
+  "15-algorithms-pcp":      ("Algorithms, procedures and PCP", "For_CS3100_Fall2024/19_Algo_Proc_PCP/CH15.ipynb"),
+  "17-bdd-npc":             ("BDDs and NP-completeness", "BDD/BDD_NPC.ipynb"),
+  "18-church-turing":       ("The Church-Turing thesis", "For_CS3100_Fall2024/21_NPC_Lambda/CH18_Church_Turing.ipynb"),
+}
+
+GITHUB = "https://github.com/ganeshutah/Jove/blob/master/%s"
+COLAB_REPO = ("https://colab.research.google.com/github/ganeshutah/Jove/blob/"
+              "master/%s")
+
+def course_url(path):
+    return (COLAB_REPO if path.endswith(".ipynb") else GITHUB) % path
+
+
 def key(nb):
     ch, folder = nb.split("/")
     if folder in OVERRIDE:
@@ -64,6 +107,10 @@ for nb in sorted(set(nbs)):
         print("note: %s collided; using key %s" % (nb.split("/")[1], k))
 
 assert len(seen) == len(set(nbs)), "a notebook was dropped"
+
+clash = (set(seen) | set(MANUAL)) & set(COURSE)
+assert not clash, "key collision: %s" % sorted(clash)
+assert not (set(seen) & set(MANUAL)), "key collision with MANUAL"
 
 os.makedirs(OUT, exist_ok=True)
 rows = []
@@ -94,6 +141,23 @@ with open(os.path.join(OUT, "KEYS.md"), "w") as fh:
     for k, nb, url in rows:
         fh.write("| [`go/%s`](/go/%s) | [%s](%s) |\n"
                  % (k, k, nb.split("/")[1], url))
+    fh.write("\n## Course notebooks linked from the book's activity boxes\n\n")
+    fh.write("| Short link | Notebook |\n|---|---|\n")
+    for k in sorted(COURSE, key=lambda x: (int(x.split("-")[0]), x)):
+        what, path = COURSE[k]
+        fh.write("| [`go/%s`](/go/%s) | [%s](%s) |\n"
+                 % (k, k, what, course_url(path)))
+
+for k, (what, path) in COURSE.items():
+    url = course_url(path)
+    with open(os.path.join(OUT, k + ".html"), "w") as fh:
+        fh.write(
+            '<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
+            '<title>Jove activity: %s</title>\n<link rel="canonical" href="%s">\n'
+            '<meta http-equiv="refresh" content="0; url=%s">\n</head>\n<body>\n'
+            '<p>Taking you to <b>%s</b>.</p>\n'
+            '<p>If nothing happens, <a href="%s">open it here</a>.</p>\n'
+            '</body>\n</html>\n' % (k, url, url, what, url))
 
 for k, (what, url) in MANUAL.items():
     with open(os.path.join(OUT, k + ".html"), "w") as fh:
@@ -105,5 +169,5 @@ for k, (what, url) in MANUAL.items():
             '<p>If nothing happens, <a href="%s">open it here</a>.</p>\n'
             '</body>\n</html>\n' % (what, url, url, what, url))
 
-print("wrote %d activity redirects and %d other links into %s"
-      % (len(rows), len(MANUAL), os.path.normpath(OUT)))
+print("wrote %d concept, %d course and %d other redirects into %s"
+      % (len(rows), len(COURSE), len(MANUAL), os.path.normpath(OUT)))

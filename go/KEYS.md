@@ -212,3 +212,36 @@ book it is permanent, so these names do not change.
 | [`go/9-round-trip`](/go/9-round-trip) | [Concept-Round-Trip-Check](https://colab.research.google.com/github/ganeshutah/Jove/blob/master/Concept-Notebooks/Chapter9-NFA2RE/Concept-Round-Trip-Check/Concept-Round-Trip-Check.ipynb) |
 | [`go/9-state-elimination`](/go/9-state-elimination) | [Concept-State-Elimination](https://colab.research.google.com/github/ganeshutah/Jove/blob/master/Concept-Notebooks/Chapter9-NFA2RE/Concept-State-Elimination/Concept-State-Elimination.ipynb) |
 | [`go/9-three-models`](/go/9-three-models) | [Concept-Three-Models-Equally-Powerful](https://colab.research.google.com/github/ganeshutah/Jove/blob/master/Concept-Notebooks/Chapter9-NFA2RE/Concept-Three-Models-Equally-Powerful/Concept-Three-Models-Equally-Powerful.ipynb) |
+
+## Course notebooks linked from the book's activity boxes
+
+| Short link | Notebook |
+|---|---|
+| [`go/0-overview`](/go/0-overview) | [Overview of CS3100](https://colab.research.google.com/github/ganeshutah/Jove/blob/master/For_CS3100_Fall2024/00_Overview_Of_CS3100/Overview_Of_CS3100.ipynb) |
+| [`go/1-diophantine-lab`](/go/1-diophantine-lab) | [Diophantine equations](https://colab.research.google.com/github/ganeshutah/Jove/blob/master/For_CS3100_Fall2024/01_Computability_Languages/1b_Diophantine.ipynb) |
+| [`go/2-language-basics`](/go/2-language-basics) | [Language basics](https://colab.research.google.com/github/ganeshutah/Jove/blob/master/For_CS3100_Fall2024/01_Computability_Languages/1c_Language_Basics.ipynb) |
+| [`go/2-language-details`](/go/2-language-details) | [Language details](https://colab.research.google.com/github/ganeshutah/Jove/blob/master/For_CS3100_Fall2024/01_Computability_Languages/1d_Language_Details.ipynb) |
+| [`go/3-langdef-py`](/go/3-langdef-py) | [LangDef.py, the language library](https://github.com/ganeshutah/Jove/blob/master/jove/LangDef.py) |
+| [`go/3-lexicographic-order`](/go/3-lexicographic-order) | [Lexicographic order](https://colab.research.google.com/github/ganeshutah/Jove/blob/master/For_CS3100_Fall2024/01_Computability_Languages/1f_lexlt.ipynb) |
+| [`go/4-basic-dfa`](/go/4-basic-dfa) | [Basic DFA](https://colab.research.google.com/github/ganeshutah/Jove/blob/master/For_CS3100_Fall2024/02_Basic_DFA/Basic_DFA.ipynb) |
+| [`go/5-dfa-illustrations`](/go/5-dfa-illustrations) | [DFA illustrations](https://colab.research.google.com/github/ganeshutah/Jove/blob/master/For_CS3100_Fall2024/03_Advanced_DFA/DFA-Illustrations.ipynb) |
+| [`go/6-dfa-algorithms`](/go/6-dfa-algorithms) | [DFA algorithms](https://colab.research.google.com/github/ganeshutah/Jove/blob/master/For_CS3100_Fall2024/03_Advanced_DFA/DFA_Algorithms.ipynb) |
+| [`go/7-basic-nfa`](/go/7-basic-nfa) | [Basic NFA](https://colab.research.google.com/github/ganeshutah/Jove/blob/master/For_CS3100_Fall2024/04_NFA/Basic_NFA.ipynb) |
+| [`go/7-basic-nfa2dfa`](/go/7-basic-nfa2dfa) | [Basic NFA to DFA](https://colab.research.google.com/github/ganeshutah/Jove/blob/master/For_CS3100_Fall2024/05_NFA2DFA/Basic_NFA2DFA.ipynb) |
+| [`go/7-every-3block-has-2`](/go/7-every-3block-has-2) | [Every 3-block has two](https://colab.research.google.com/github/ganeshutah/Jove/blob/master/For_CS3100_Fall2024/05_NFA2DFA/Every_3Block_Has2.ipynb) |
+| [`go/7-nfa-operations`](/go/7-nfa-operations) | [NFA operations](https://colab.research.google.com/github/ganeshutah/Jove/blob/master/For_CS3100_Fall2024/04_NFA/NFA_Operations.ipynb) |
+| [`go/7-nfa-tutorial`](/go/7-nfa-tutorial) | [NFA tutorial](https://colab.research.google.com/github/ganeshutah/Jove/blob/master/For_CS3100_Fall2024/04_NFA/NFA_Tutorial.ipynb) |
+| [`go/8-postage-stamp-test`](/go/8-postage-stamp-test) | [Postage stamp test](https://colab.research.google.com/github/ganeshutah/Jove/blob/master/For_CS3100_Fall2024/06_RE/Postage_Stamp_Test.ipynb) |
+| [`go/8-reglang-tutorial`](/go/8-reglang-tutorial) | [Regular language tutorial](https://colab.research.google.com/github/ganeshutah/Jove/blob/master/For_CS3100_Fall2024/06_RE/RegLang_Tutorial.ipynb) |
+| [`go/9-re-exercises`](/go/9-re-exercises) | [RE exercises](https://colab.research.google.com/github/ganeshutah/Jove/blob/master/For_CS3100_Fall2024/08_Min_DFA/RE_Exercises_For_Quiz5.ipynb) |
+| [`go/10-derivatives-lab`](/go/10-derivatives-lab) | [Derivatives, worked through](https://colab.research.google.com/github/ganeshutah/Jove/blob/master/For_CS3100_Fall2024/15_Derivatives/CH10_Derivatives_Chatty.ipynb) |
+| [`go/11-calculator-ptree`](/go/11-calculator-ptree) | [Calculator with parse-tree drawing](https://colab.research.google.com/github/ganeshutah/Jove/blob/master/For_CS3100_Fall2024/11_CFG/Calculator_with_Parse_Tree_Drawing.ipynb) |
+| [`go/11-re2nfa-ptree`](/go/11-re2nfa-ptree) | [RE to NFA with parse trees](https://colab.research.google.com/github/ganeshutah/Jove/blob/master/For_CS3100_Fall2024/11_CFG/RE2_NFA_PT.ipynb) |
+| [`go/12-pda-examples`](/go/12-pda-examples) | [PDA examples](https://colab.research.google.com/github/ganeshutah/Jove/blob/master/For_CS3100_Fall2024/10_PDA/pdas_lec15.ipynb) |
+| [`go/12-pda-exercises`](/go/12-pda-exercises) | [PDA exercises](https://colab.research.google.com/github/ganeshutah/Jove/blob/master/For_CS3100_Fall2024/10_PDA/PDA_Exs_Lec19.ipynb) |
+| [`go/12-pda-lab`](/go/12-pda-lab) | [Pushdown automata](https://colab.research.google.com/github/ganeshutah/Jove/blob/master/For_CS3100_Fall2024/10_PDA/CH12.ipynb) |
+| [`go/13-tm-examples`](/go/13-tm-examples) | [Turing machine examples](https://colab.research.google.com/github/ganeshutah/Jove/blob/master/For_CS3100_Fall2024/17_DTMs_and_NDTMs/CH13-TM-Examples.ipynb) |
+| [`go/13-tm-illustrations`](/go/13-tm-illustrations) | [Turing machine illustrations](https://colab.research.google.com/github/ganeshutah/Jove/blob/master/For_CS3100_Fall2024/18_More_TM_Exs/TM_Illustrations_Lec21.ipynb) |
+| [`go/15-algorithms-pcp`](/go/15-algorithms-pcp) | [Algorithms, procedures and PCP](https://colab.research.google.com/github/ganeshutah/Jove/blob/master/For_CS3100_Fall2024/19_Algo_Proc_PCP/CH15.ipynb) |
+| [`go/17-bdd-npc`](/go/17-bdd-npc) | [BDDs and NP-completeness](https://colab.research.google.com/github/ganeshutah/Jove/blob/master/BDD/BDD_NPC.ipynb) |
+| [`go/18-church-turing`](/go/18-church-turing) | [The Church-Turing thesis](https://colab.research.google.com/github/ganeshutah/Jove/blob/master/For_CS3100_Fall2024/21_NPC_Lambda/CH18_Church_Turing.ipynb) |
