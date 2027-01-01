@@ -37,6 +37,63 @@ title: Students and Service
 - **Best Student Paper awards** at the DRBSD Workshop and at Supercomputing
   (SC) 2020 — see the [publications](publications.html) page.
 
+## PhD Advisees
+
+Committees chaired, with the latest known position for each graduate.
+
+### Current
+
+- **Joe Nguyen** — expected defense Fall 2027.
+- **Harvey Dam** — expected defense Spring 2026.
+- **John Jacobson** — defense date not yet set.
+
+### Graduated
+
+- **2026** — Anh B. Tran (Intel).
+- **2025** — Tripti Agarwal (Amazon Sciences).
+- **2025** — Tanmay Tirpankar (NVIDIA).
+- **2024** — Mark Baranowski (staff researcher, University of Utah).
+- **2024** — Thanh Son Nguyen (researcher in formal methods, AWS Research).
+- **2024** — Xinyi Li (Together AI).
+- **2021** — Saeed Taheri (eBay).
+- **2021** — Vinu Joseph (NVIDIA Research Labs).
+- **2021** — Mohammed S. Al-Mahfoudh (independent researcher). Co-advised;
+  the advisor was Prof. Ryan Stutsman.
+- **2020** — Arnab Das (Apple).
+- **2017** — Simone Atzeni (NVIDIA).
+- **2016** — Wei-Fan Chiang (Crogl).
+- **2016** — Vishal Sharma (AWS).
+- **2016** — Sriram Aananthakrishnan (Intel).
+- **2015** — Peng Li (Zoox).
+- **2012** — Subodh Sharma (Pankaj Gupta Chair Associate Professor, Computer
+  Science, IIT Delhi).
+- **2011** — Anh Vo (Microsoft).
+- **2010** — Sarvani Vakkalanka (Google).
+- **2010** — Guodong Li (Apple).
+- **2009** — Yu Yang (Verkada).
+- **2008** — Xiaofang Chen (Pinterest).
+- **2007** — Robert Palmer (principal agentic engineer, Qualcomm).
+- **2006** — Ritwik Bhattacharya (CTO, Careforth).
+- **2004** — Ali Sezgin (Facebook).
+- **2004** — Yue Yang (Oracle Health Data Intelligence).
+- **2003** — Annette Bunker (Intel). Co-advised; the advisor was Konrad
+  Slind.
+- **2001** — Mike Jones (Chair, Computer Science, Brigham Young University).
+- **2000** — Ravi Hosabettu (Microsoft).
+- **1999** — Ratan Nalumasu (Google).
+- **1996** — Prabhakar Kudva (research staff member, IBM).
+- **1992** — Venkatesh Akella (Professor, ECE, UC Davis).
+
+<!-- Transcribed from CV/TEACHING.tex in the Ganesh-CV-Resume-CandP repo,
+     "Current Ph.D. Student Committes..." through "...Venkatesh Akella".
+     Two departures from that file, both deliberate:
+       * It spells the 2024 graduate "Thanson Nguyen"; this page uses "Thanh
+         Son Nguyen", the form his papers carry and the one the publications
+         page already uses. Fix whichever is wrong in both places.
+       * John Jacobson's expected defense is "??" there, so it is written
+         here as not yet set rather than printed as punctuation.
+     Update both files together when a student defends. -->
+
 ## Service
 
 **Associate Editor**,
