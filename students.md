@@ -5,6 +5,18 @@ title: Students and Service
 
 ## Student recognition
 
+- **Best Paper Award**, 17th NASA Formal Methods Symposium (NFM 2025),
+  Williamsburg, Virginia, June 2025, carrying a €1,500 prize sponsored by
+  Springer. Ph.D. student co-author: **Benjamin Valpey**, University of
+  Rochester. Benjamin Valpey, Xinyi Li, Sreepathi Pai, Ganesh Gopalakrishnan,
+  *An SMT Formalization of Mixed-Precision Matrix Multiplication: Modeling
+  Three Generations of Tensor Cores*. The paper formalizes the GPU tensor
+  cores that AI workloads run on, so algorithms built over them can be
+  analyzed automatically and rigorously instead of only measured. Applying it
+  showed that a recently proposed algorithm, argued to be more accurate than
+  its predecessors on empirical evidence alone, is in fact less accurate on
+  some inputs.
+  [Announcement](https://www.cs.rochester.edu/news-events/news/2025/2025-07-28_valpey-wins.html).
 - **Test of Time Honorable Mention**, Foundations of Software Engineering —
   awarded 2020 for a paper written in 2010. Ph.D. student: **Guodong Li**.
   Guodong Li and Ganesh Gopalakrishnan,

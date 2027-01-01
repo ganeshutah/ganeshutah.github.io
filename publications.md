@@ -33,7 +33,8 @@ All of the entries below are also available as
 - **An SMT Formalization of Mixed-Precision Matrix Multiplication: Modeling
   Three Generations of Tensor Cores** — Benjamin Valpey, Xinyi Li, Sreepathi
   Pai, Ganesh Gopalakrishnan. *NASA Formal Methods (NFM) 2025, pages
-  360–379.*
+  360–379.* **Best Paper Award.**
+  [announcement](https://www.cs.rochester.edu/news-events/news/2025/2025-07-28_valpey-wins.html)
 - **GORC: A Graph Neural Network Based Static Data Race Checker for OpenMP** —
   Anh Tran, Ignacio Laguna, Konstantinos Parasyris, Giorgis Georgakoudis,
   Ganesh Gopalakrishnan. *ISC High Performance 2025, pages 1–15.*
