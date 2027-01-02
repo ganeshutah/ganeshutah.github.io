@@ -105,8 +105,13 @@ EXTRA = {
   # (Chapter 6, concept 13); the other two follow it as concepts 14 and 15,
   # so nav() and the chapter README carry a reader on from here.
   "6-karpathy-gpt": ("Karpathy's GPT as a Markov chain, learning a Jove DFA",
-                     "Chapter6-DFAOps/Concept-Karpathy-GPT-On-A-Jove-DFA/"
+                     "Concept-Notebooks/Chapter6-DFAOps/"
+                     "Concept-Karpathy-GPT-On-A-Jove-DFA/"
                      "Concept-Karpathy-GPT-On-A-Jove-DFA.ipynb"),
+  # A module, not a notebook: the pure-Python PCP solver that replaced the
+  # Linux-only binary. course_url() sends a .py to the GitHub blob view.
+  "15-pcp-solver": ("PcpSolverPy.py, the pure-Python PCP solver",
+                    "jove/PcpSolverPy.py"),
 }
 
 # Both tables point into Concept-Notebooks/ and open in Colab.
@@ -198,7 +203,7 @@ with open(os.path.join(OUT, "KEYS.md"), "w") as fh:
     for k in sorted(EXTRA, key=lambda x: (int(x.split("-")[0]), x)):
         what, path = EXTRA[k]
         fh.write("| [`go/%s`](/go/%s) | [%s](%s) |\n"
-                 % (k, k, what, NB_COLAB % path))
+                 % (k, k, what, course_url(path)))
     fh.write("\n## Course notebooks linked from the book's activity boxes\n\n")
     fh.write("| Short link | Notebook |\n|---|---|\n")
     for k in sorted(COURSE, key=lambda x: (int(x.split("-")[0]), x)):
@@ -207,7 +212,7 @@ with open(os.path.join(OUT, "KEYS.md"), "w") as fh:
                  % (k, k, what, course_url(path)))
 
 for k, (what, path) in list(SOS.items()) + list(EXTRA.items()):
-    url = NB_COLAB % path
+    url = NB_COLAB % path if k in SOS else course_url(path)
     with open(os.path.join(OUT, k + ".html"), "w") as fh:
         fh.write(
             '<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
