@@ -108,10 +108,13 @@ EXTRA = {
                      "Concept-Notebooks/Chapter6-DFAOps/"
                      "Concept-Karpathy-GPT-On-A-Jove-DFA/"
                      "Concept-Karpathy-GPT-On-A-Jove-DFA.ipynb"),
-  # A module, not a notebook: the pure-Python PCP solver that replaced the
-  # Linux-only binary. course_url() sends a .py to the GitHub blob view.
-  "15-pcp-solver": ("PcpSolverPy.py, the pure-Python PCP solver",
-                    "jove/PcpSolverPy.py"),
+  # The reader's guide to the pure-Python PCP solver that replaced the
+  # Linux-only binary -- quick start, API, how it works. Better than
+  # landing someone on the module source. course_url() sends anything
+  # that is not a .ipynb to the GitHub blob view, which renders Markdown.
+  "15-pcp-solver": ("Jove's PCP solver: how to use it, and how it works",
+                    "Concept-Notebooks/Chapter15-PCP/PCP-Solver/"
+                    "PCP-Solver-Doc.md"),
 }
 
 # Both tables point into Concept-Notebooks/ and open in Colab.

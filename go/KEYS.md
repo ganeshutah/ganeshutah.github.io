@@ -227,7 +227,7 @@ book it is permanent, so these names do not change.
 | Short link | Notebook |
 |---|---|
 | [`go/6-karpathy-gpt`](/go/6-karpathy-gpt) | [Karpathy's GPT as a Markov chain, learning a Jove DFA](https://colab.research.google.com/github/ganeshutah/Jove/blob/master/Concept-Notebooks/Chapter6-DFAOps/Concept-Karpathy-GPT-On-A-Jove-DFA/Concept-Karpathy-GPT-On-A-Jove-DFA.ipynb) |
-| [`go/15-pcp-solver`](/go/15-pcp-solver) | [PcpSolverPy.py, the pure-Python PCP solver](https://github.com/ganeshutah/Jove/blob/master/jove/PcpSolverPy.py) |
+| [`go/15-pcp-solver`](/go/15-pcp-solver) | [Jove's PCP solver: how to use it, and how it works](https://github.com/ganeshutah/Jove/blob/master/Concept-Notebooks/Chapter15-PCP/PCP-Solver/PCP-Solver-Doc.md) |
 
 ## Course notebooks linked from the book's activity boxes
 
