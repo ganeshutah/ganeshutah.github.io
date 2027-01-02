@@ -97,7 +97,20 @@ SOS = {
 }
 
 GITHUB = "https://github.com/ganeshutah/Jove/blob/master/%s"
-SOS_COLAB = ("https://colab.research.google.com/github/ganeshutah/Jove/blob/"
+# Concept notebooks keyed directly rather than through the proposal table,
+# because the table leaves them unplaced and the generator only mints keys
+# for notebooks the table lists.
+EXTRA = {
+  # The GPT / transformer thread. One key only: this is the lead notebook
+  # (Chapter 6, concept 13); the other two follow it as concepts 14 and 15,
+  # so nav() and the chapter README carry a reader on from here.
+  "6-karpathy-gpt": ("Karpathy's GPT as a Markov chain, learning a Jove DFA",
+                     "Chapter6-DFAOps/Concept-Karpathy-GPT-On-A-Jove-DFA/"
+                     "Concept-Karpathy-GPT-On-A-Jove-DFA.ipynb"),
+}
+
+# Both tables point into Concept-Notebooks/ and open in Colab.
+NB_COLAB = ("https://colab.research.google.com/github/ganeshutah/Jove/blob/"
              "master/Concept-Notebooks/%s")
 COLAB_REPO = ("https://colab.research.google.com/github/ganeshutah/Jove/blob/"
               "master/%s")
@@ -138,10 +151,12 @@ assert len(seen) == len(set(nbs)), "a notebook was dropped"
 clash = (set(seen) | set(MANUAL)) & set(COURSE)
 assert not clash, "key collision: %s" % sorted(clash)
 assert not (set(seen) & set(MANUAL)), "key collision with MANUAL"
-clash = set(SOS) & (set(seen) | set(MANUAL) | set(COURSE))
-assert not clash, "key collision with SOS: %s" % sorted(clash)
-over = [k for k in SOS if len(k) > 24]
-assert not over, "SOS key too long for a margin line: %s" % over
+for name, tbl in (("SOS", SOS), ("EXTRA", EXTRA)):
+    clash = set(tbl) & (set(seen) | set(MANUAL) | set(COURSE))
+    assert not clash, "key collision with %s: %s" % (name, sorted(clash))
+    over = [k for k in tbl if len(k) > 24]
+    assert not over, "%s key too long for a margin line: %s" % (name, over)
+assert not (set(SOS) & set(EXTRA)), "SOS/EXTRA key collision"
 
 os.makedirs(OUT, exist_ok=True)
 rows = []
@@ -177,7 +192,13 @@ with open(os.path.join(OUT, "KEYS.md"), "w") as fh:
     for k in sorted(SOS, key=lambda x: (int(x.split("-")[0]), x)):
         what, path = SOS[k]
         fh.write("| [`go/%s`](/go/%s) | [%s](%s) |\n"
-                 % (k, k, what, SOS_COLAB % path))
+                 % (k, k, what, NB_COLAB % path))
+    fh.write("\n## Other concept notebooks\n\n")
+    fh.write("| Short link | Notebook |\n|---|---|\n")
+    for k in sorted(EXTRA, key=lambda x: (int(x.split("-")[0]), x)):
+        what, path = EXTRA[k]
+        fh.write("| [`go/%s`](/go/%s) | [%s](%s) |\n"
+                 % (k, k, what, NB_COLAB % path))
     fh.write("\n## Course notebooks linked from the book's activity boxes\n\n")
     fh.write("| Short link | Notebook |\n|---|---|\n")
     for k in sorted(COURSE, key=lambda x: (int(x.split("-")[0]), x)):
@@ -185,8 +206,8 @@ with open(os.path.join(OUT, "KEYS.md"), "w") as fh:
         fh.write("| [`go/%s`](/go/%s) | [%s](%s) |\n"
                  % (k, k, what, course_url(path)))
 
-for k, (what, path) in SOS.items():
-    url = SOS_COLAB % path
+for k, (what, path) in list(SOS.items()) + list(EXTRA.items()):
+    url = NB_COLAB % path
     with open(os.path.join(OUT, k + ".html"), "w") as fh:
         fh.write(
             '<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
@@ -217,5 +238,7 @@ for k, (what, url) in MANUAL.items():
             '<p>If nothing happens, <a href="%s">open it here</a>.</p>\n'
             '</body>\n</html>\n' % (what, url, url, what, url))
 
-print("wrote %d concept, %d SOS, %d course and %d other redirects into %s"
-      % (len(rows), len(SOS), len(COURSE), len(MANUAL), os.path.normpath(OUT)))
+print("wrote %d concept, %d SOS, %d extra, %d course and %d other "
+      "redirects into %s"
+      % (len(rows), len(SOS), len(EXTRA), len(COURSE), len(MANUAL),
+         os.path.normpath(OUT)))

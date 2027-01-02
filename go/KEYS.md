@@ -222,6 +222,12 @@ book it is permanent, so these names do not change.
 | [`go/8-sos-morse`](/go/8-sos-morse) | [SOS in Morse, corrected one bit at a time](https://colab.research.google.com/github/ganeshutah/Jove/blob/master/Concept-Notebooks/Chapter8-RE/Concept-SOS-Morse-Code-One-Bit-Correcting/Concept-SOS-Morse-Code-One-Bit-Correcting.ipynb) |
 | [`go/12-pda-sos`](/go/12-pda-sos) | [A PDA as SOS derivation rules](https://colab.research.google.com/github/ganeshutah/Jove/blob/master/Concept-Notebooks/Chapter12-PDA/Concept-PDA-Basics/Concept-PDA-Basics-SOS.ipynb) |
 
+## Other concept notebooks
+
+| Short link | Notebook |
+|---|---|
+| [`go/6-karpathy-gpt`](/go/6-karpathy-gpt) | [Karpathy's GPT as a Markov chain, learning a Jove DFA](https://colab.research.google.com/github/ganeshutah/Jove/blob/master/Concept-Notebooks/Chapter6-DFAOps/Concept-Karpathy-GPT-On-A-Jove-DFA/Concept-Karpathy-GPT-On-A-Jove-DFA.ipynb) |
+
 ## Course notebooks linked from the book's activity boxes
 
 | Short link | Notebook |
